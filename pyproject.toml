@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "schedforge"
+version = "0.1.0"
+description = "Deterministic cluster scheduler simulator: DRF fairness, gang scheduling, preemption, backfill, quotas"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
